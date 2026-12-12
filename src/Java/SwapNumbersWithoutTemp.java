@@ -4,7 +4,7 @@ public class SwapNumbersWithoutTemp {
 
 	public static void main(String[] args) {
 		
-		// Swap Two Numbers Without Temp Variable
+		// Swap Two Numbers Without Temporary Variable
 
 		int a = 10;
 		int b = 20;
