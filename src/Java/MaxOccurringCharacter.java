@@ -3,8 +3,8 @@ package Java;
 public class MaxOccurringCharacter {
 
 	public static void main(String[] args) {
-		// Find the Maximum Occurring Character in a String
 		
+		// Find the Maximum Occurring Character in a String
 
         String str = "success";
 
