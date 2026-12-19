@@ -4,6 +4,7 @@ public class RemoveDuplicateFromArray {
 
 	public static void main(String[] args) {
 		
+		//Remove Duplicates from an Array
 		
 		int[] arr = {10, 20, 10, 30, 20, 40};
 
