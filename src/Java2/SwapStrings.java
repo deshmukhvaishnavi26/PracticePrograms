@@ -3,7 +3,7 @@ package Java2;
 public class SwapStrings {
 
 	public static void main(String[] args) {
-		// 
+		// Swap 2 strings without using 3rd variable
 		
 		String str1 = "Hello";
 		String str2 = "World";
