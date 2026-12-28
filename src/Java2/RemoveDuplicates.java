@@ -23,6 +23,13 @@ public class RemoveDuplicates {
 		HashSet<Integer> set = new HashSet<>(numbers);
 		
 		System.out.println("Unique Elements: " + set);
+		
+		if(numbers.size() != set.size()) {
+			System.out.println("\nDuplicate elements Found!");
+		}
+		else {
+			System.out.println("No Duplicates!");
+		}
 
 	}
 
